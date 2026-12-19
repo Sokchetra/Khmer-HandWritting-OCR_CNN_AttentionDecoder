@@ -1,0 +1,21 @@
+{
+  "version": "v1.0-gold",
+  "splits": {
+    "train": {
+      "lines": 1606,
+      "pages": 363,
+      "writers": 36
+    },
+    "val": {
+      "lines": 194,
+      "pages": 53,
+      "writers": 6
+    },
+    "test": {
+      "lines": 217,
+      "pages": 51,
+      "writers": 6
+    }
+  },
+  "total_lines": 2017
+}
